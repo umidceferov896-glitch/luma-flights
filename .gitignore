@@ -1,0 +1,10 @@
+.env*
+!.env.example
+.next/
+node_modules/
+work/
+outputs/
+*.tsbuildinfo
+.data/
+.vercel/
+
