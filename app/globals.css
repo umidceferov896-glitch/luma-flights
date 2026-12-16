@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer components {
+ .loading-screen { @apply min-h-screen grid place-content-center text-teal-700 font-bold text-3xl tracking-tight; }
+}
+
